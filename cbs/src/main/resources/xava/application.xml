@@ -1,0 +1,116 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+<!DOCTYPE application SYSTEM "dtds/application.dtd">
+<application name="cbs">
+    
+        <!-- Default module when logged in -->
+    <default-module>User</default-module>
+    
+    <!-- ========== SIGNIN MODULE (Public access) ========== -->
+    <module name="SignIn">
+        <model name="SignIn"/>
+        <controller name="SignIn"/>
+    </module>
+    
+    <!-- ========== USER MANAGEMENT ========== -->
+    <module name="User">
+        <model name="User"/>
+        <view name="Main"/>
+        <view name="Create"/>
+    </module>
+    
+    <module name="Role">
+        <model name="Role"/>
+    </module>
+    
+    <module name="Permission">
+        <model name="Permission"/>
+    </module>
+   
+    <module name="ChartOfAccount">
+        <model name="ChartOfAccount"/>c
+        <tab name="ChartOfAccountList"/>
+        
+        <view name="Complete"/>
+        <view name="Create"/>
+        <controller name="ChartOfAccount"/>
+    </module>
+    
+    <module name="Account">
+       <model name="Account"/>
+       <tab name="AccountList"/>
+       <view name="Complete"/>
+       <controller name="Account"/>
+    </module>
+    
+    <module name="SubjectType">
+        <model name="SubjectType"/>
+        <view name="Main"/>
+        <tab name="Default"/>
+        <controller name="SubjectType"/>
+    </module>
+    
+    <module name="IndividualSubject">
+        <model name="IndividualSubject"/>
+        <view name="Main"/>
+        <tab name="List"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <module name="ContractType">
+        <model name="ContractType"/>
+        <view name="Main"/>
+        <view name="Create"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <module name="Interface">
+        <model name="Interface"/>
+        <view name="Main"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <module name="IndividualContract">
+        <model name="IndividualContract"/>
+        <view name="Main"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <module name="AccountingScheme">
+        <model name="AccountingScheme"/>
+        <view name="Main"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <module name="Institution">
+        <model name="Institution"/>
+        <view name="Main"/>
+        <view name="Create"/>
+        <tab name="Default"/>
+        <controller name="Institution" />
+    </module>
+    
+    <module name="RdxUnit">
+        <model name="RdxUnit"/>
+        <view name="Main"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+        <controller name="RdxUnit"/>
+    </module>
+    
+    <module name="Iso8583InterfaceUnit">
+        <model name="Iso8583InterfaceUnit"/>
+        <controller name="CRUD"/>
+    </module>
+    
+    <!-- Transaction Monitor Module -->
+    <module name="TransactionMonitor">
+        <model name="TransactionMonitor"/>
+        <tab name="Default"/>
+        <controller name="CRUD"/>
+    </module>
+    
+</application>

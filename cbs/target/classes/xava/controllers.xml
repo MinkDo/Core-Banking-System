@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE controllers SYSTEM "dtds/controllers.dtd">
+<controllers>
+
+<!-- ========== SIGNIN CONTROLLER ========== -->
+<controller name="SignIn">
+    <!-- Main sign in action -->
+    <action name="signIn" 
+        class="com.yourcompany.cbs.actions.SignInAction"
+        mode="detail"
+        icon="ok"
+        label="Sign in"
+        keystroke="Control ENTER"/>
+    
+    <!-- Hide default CRUD actions -->
+    <action name="new" hidden="true"/>
+    <action name="save" hidden="true"/>
+    <action name="delete" hidden="true"/>
+    <action name="search" hidden="true"/>
+    <action name="list" hidden="true"/>
+</controller>
+
+<!-- ========== USER MANAGEMENT CONTROLLER ========== -->
+<controller name="User">
+    <!-- Nút New: hiển thị trong LIST view -->
+    <action name="new"
+        class="com.yourcompany.cbs.actions.CreateAction"
+        mode="list"
+        icon="new"
+        keystroke="Ctrl N"
+        hidden="false"
+        description="Create new User"/>
+    
+    <!-- Nút Save: hiển thị trong DETAIL view (sau khi bấm New) -->
+    <action name="save"
+        class="com.yourcompany.cbs.actions.SaveUserAction"
+        mode="detail"
+        icon="save"
+        keystroke="Ctrl S"
+        hidden="false"
+        description="Save User"/>
+</controller>
+
+<!-- ========== INSTITUTION CONTROLLER ========== -->
+<controller name="Institution">
+    <!-- Nút New: hiển thị trong LIST view -->
+    <action name="new"
+        class="com.yourcompany.cbs.actions.CreateAction"
+        mode="list"
+        icon="new"
+        keystroke="Ctrl N"
+        hidden="false"
+        description="Create new Institution"/>
+
+    <!-- Nút Save: hiển thị trong DETAIL view (sau khi bấm New) -->
+    <action name="save"
+        class="com.yourcompany.cbs.actions.NewSaveAction"
+        mode="detail"
+        icon="save"
+        keystroke="Ctrl S"
+        hidden="false"
+        description="Save Institution"/>
+</controller>
+
+<!-- ========== CHART OF ACCOUNT CONTROLLER ========== -->
+<controller name="ChartOfAccount">
+    <!-- Nút New: hiển thị trong LIST view -->
+    <action name="new"
+        class="com.yourcompany.cbs.actions.CreateAction"
+        mode="list"
+        icon="new"
+        keystroke="Ctrl N"
+        hidden="false"
+        description="Create new Chart of Account"/>
+
+    <!-- Nút Save: hiển thị trong DETAIL view (sau khi bấm New) -->
+    <action name="save"
+        class="com.yourcompany.cbs.actions.NewSaveAction"
+        mode="detail"
+        icon="save"
+        keystroke="Ctrl S"
+        hidden="false"
+        description="Save"/>
+</controller>
+
+<!-- ========== RDX UNIT CONTROLLER ========== -->
+<controller name="RdxUnit">
+    <action name="startUnit"
+            class="com.yourcompany.cbs.actions.StartUnitAction"
+            mode="detail"
+            label="Start"
+            icon="play"/>
+            
+    <action name="endUnit"
+            class="com.yourcompany.cbs.actions.EndUnitAction"
+            mode="detail"
+            label="End"
+            icon="stop"/>
+</controller>
+
+<!-- ========== ACCOUNT CONTROLLER ========== -->
+<controller name="Account">
+    <action name="createCustom"
+        class="com.yourcompany.cbs.actions.CreateAccountAction"
+        icon="new"
+        mode="list"
+        description="Create"/>
+        
+    <!-- Nút New: hiển thị trong LIST view -->
+    <action name="new"
+        class="com.yourcompany.cbs.actions.CreateAction"
+        mode="list"
+        icon="new"
+        keystroke="Ctrl N"
+        hidden="false"
+        description="Create new Account"/>
+
+    <!-- Nút Save: hiển thị trong DETAIL view (sau khi bấm New) -->
+    <action name="save"
+        class="com.yourcompany.cbs.actions.NewSaveAction"
+        mode="detail"
+        icon="save"
+        keystroke="Ctrl S"
+        hidden="false"
+        description="Save"/>
+</controller>
+
+<!-- ========== SUBJECT TYPE CONTROLLER ========== -->
+<controller name="SubjectType">
+    <!-- Nút New: hiển thị trong LIST view -->
+    <action name="new"
+        class="com.yourcompany.cbs.actions.CreateAction"
+        mode="list"
+        icon="new.gif"
+        keystroke="Ctrl N"
+        hidden="false"
+        description="Create"/>
+
+    <!-- Nút Save: hiển thị trong DETAIL view (sau khi bấm New) -->
+    <action name="save"
+        class="com.yourcompany.cbs.actions.NewSaveAction"
+        mode="detail"
+        icon="save"
+        keystroke="Ctrl S"
+        hidden="false"
+        description="Save"/>
+</controller>
+
+</controllers>

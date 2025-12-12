@@ -1,0 +1,42 @@
+/*
+Put here your own style
+*/
+[id$="_Dashboard__core"] .ox-view {
+	max-width: 900px;
+	margin-top: 40px;
+	margin-left: auto;
+	margin-right: auto;
+}
+[id$="_Dashboard__editor_totalSum"] .ox-large-display {
+    width: 307px;
+}
+
+/* ========== Transaction Monitor Styles ========== */
+
+/* Màu xanh cho SUCCESS trong list view */
+.ox-list tr.success-row td {
+    color: #28a745 !important;
+    font-weight: 500;
+}
+
+/* Màu xanh cho SUCCESS text trong detail view */
+[id*="TransactionMonitor"] .ox-value:has-text("SUCCESS"),
+[id*="TransactionMonitor"] .ox-value:has-text("S") {
+    color: #28a745 !important;
+    font-weight: bold;
+}
+
+/* Style cho Request/Response display - mono font cho dễ đọc */
+[id*="TransactionMonitor"] [id$="_requestDisplay"] .ox-value,
+[id*="TransactionMonitor"] [id$="_responseDisplay"] .ox-value {
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-height: 400px;
+    overflow-y: auto;
+}

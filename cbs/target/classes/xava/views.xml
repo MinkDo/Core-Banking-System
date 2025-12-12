@@ -1,0 +1,5 @@
+<view name="Default">
+    <list>
+        <row-action action="SubjectType.showChildren"/>
+    </list>
+</view>
